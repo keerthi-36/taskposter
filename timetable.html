@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Timetable</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 20px; background:#fff; }
+  .timetable { border-collapse: collapse; width: 100%; max-width: 1100px; margin: auto; }
+  .timetable th, .timetable td {
+    border: 3px solid #8b3b3b;
+    padding: 12px 10px;
+    text-align: center;
+    vertical-align: middle;
+  }
+  .timetable th { background:#f8f3f3; font-weight:700; }
+  .time-col { width: 15%; min-width:140px; font-weight:700; text-transform:uppercase; }
+  .slot { min-width:80px; }
+  .lunch {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-weight:700;
+    background: #fff;
+  }
+  .subject { font-weight:700; }
+  .sub1 { color: #0a5bd4; }   /* blue */
+  .sub2 { color: #f39c9c; }   /* pink */
+  .sub3 { color: #c0392b; }   /* red */
+  .sub4 { color: #f1c40f; }   /* yellow */
+  .sub5 { color: #27ae60; }   /* green */
+  .notes { font-style: italic; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+<table class="timetable">
+  <tr>
+    <th class="time-col"></th>
+    <th class="slot">8:30 - 9:30</th>
+    <th class="slot">9:30 - 10:30</th>
+    <th class="slot">10:30 - 11:30</th>
+    <th class="slot">11:30 - 12:30</th>
+    <th class="slot">12:30 - 2:00</th>
+    <th class="slot">2:00 - 3:00</th>
+    <th class="slot">3:00 - 4:00</th>
+    <th class="slot">4:00 - 5:00</th>
+  </tr>
+
+  <tr>
+    <td class="time-col">MONDAY</td>
+    <td>---</td>
+    <td class="subject sub1">SUB1</td>
+    <td class="subject sub2">SUB2</td>
+    <td class="subject sub3">SUB3</td>
+    <td rowspan="6" class="lunch">L U N C H</td> <!-- lunch spans rows -->
+    <td class="subject sub4">SUB4</td>
+    <td class="subject sub5">SUB5</td>
+    <td class="notes">counselling<br>class</td>
+  </tr>
+
+  <tr>
+    <td class="time-col">TUESDAY</td>
+    <td class="subject sub1">SUB1</td>
+    <td class="subject sub2">SUB2</td>
+    <td class="subject sub3">SUB3</td>
+    <td>---</td>
+    <td class="subject sub4">SUB4</td>
+    <td class="subject sub5">SUB5</td>
+    <td class="notes">library</td>
+  </tr>
+
+  <tr>
+    <td class="time-col">WEDNESDAY</td>
+    <td class="subject sub1">SUB1</td>
+    <td class="subject sub2">SUB2</td>
+    <td class="subject sub3">SUB3</td>
+    <td>---</td>
+    <td colspan="2" class="notes">lab</td>
+    <td class="notes"> </td>
+  </tr>
+
+  <tr>
+    <td class="time-col">THURSDAY</td>
+    <td class="subject sub1">SUB1</td>
+    <td class="subject sub2">SUB2</td>
+    <td class="subject sub3">SUB3</td>
+    <td>---</td>
+    <td class="subject sub4">SUB4</td>
+    <td class="subject sub5">SUB5</td>
+    <td class="notes">library</td>
+  </tr>
+
+  <tr>
+    <td class="time-col">FRIDAY</td>
+    <td class="subject sub1">SUB1</td>
+    <td class="subject sub2">SUB2</td>
+    <td class="subject sub3">SUB3</td>
+    <td>---</td>
+    <td class="subject sub4">SUB4</td>
+    <td class="subject sub5">SUB5</td>
+    <td class="notes">library</td>
+  </tr>
+
+  <tr>
+    <td class="time-col">SATURDAY</td>
+    <td class="subject sub1">SUB1</td>
+    <td colspan="6" class="notes">seminar</td>
+    <td class="notes">library</td>
+  </tr>
+
+</table>
+
+</body>
+</html>
